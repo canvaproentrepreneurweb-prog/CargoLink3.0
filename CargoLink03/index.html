@@ -1,0 +1,387 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CargoLink | Expeditions Internationales</title>
+  <meta name="description" content="CargoLink simplifie vos expeditions internationales. Suivi colis, fret aerien, maritime et routier.">
+  <meta property="og:title" content="CargoLink - Rapide. Fiable. Mondial.">
+  <meta property="og:description" content="Plateforme logistique moderne pour vos expeditions internationales.">
+  <meta property="og:image" content="img/og-cover.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/logo-icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header home-header">
+    <div class="top-strip">
+      <a class="brand brand-prominent" href="index.html">
+        <span class="brand-wordmark" aria-label="CargoLink">
+          <span class="brand-cargo">Cargo</span><span class="brand-link">Link</span>
+        </span>
+      </a>
+      <div class="header-tools">
+        <button id="sideMenuToggle" class="menu-icon-btn" type="button" aria-label="Open options">
+          <img src="img/Obtion.png" alt="Options" class="menu-icon-image">
+          <span class="menu-icon-fallback"></span><span class="menu-icon-fallback"></span><span class="menu-icon-fallback"></span>
+        </button>
+        <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">FR</button>
+      </div>
+    </div>
+    <div class="nav-strip">
+      <button id="menuToggle" class="menu-toggle" aria-label="Ouvrir le menu">Menu</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="#services">Services</a>
+        <a href="#apropos">A propos</a>
+        <a href="tracking.html">Tracking</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-outline nav-cta" href="tracking.html">Suivre un colis</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <div id="sideMenuOverlay" class="side-menu-overlay hidden" aria-hidden="true"></div>
+  <aside id="sideMenu" class="side-menu" aria-hidden="true">
+    <div class="side-menu-head">
+      <strong id="sideMenuTitle" class="side-menu-title">Options</strong>
+      <button id="sideMenuBack" class="side-menu-back" type="button" aria-label="Go back">Back</button>
+    </div>
+    <nav class="side-menu-nav" aria-label="Options">
+      <a class="side-menu-link" data-menu="track" data-icon="T" href="tracking.html">Track a Shipment</a>
+      <a class="side-menu-link" data-menu="how" data-icon="H" href="#how-it-works">How It Works</a>
+      <a class="side-menu-link" data-menu="services" data-icon="S" href="#services">Services</a>
+      <a class="side-menu-link" data-menu="quote" data-icon="P" href="quote.html">Pricing / Quote</a>
+      <a class="side-menu-link" data-menu="support" data-icon="C" href="#" data-support-open="true">Contact Support</a>
+    </nav>
+  </aside>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">CargoLink International</p>
+        <div class="hero-copy-glass">
+          <h1>Simplifiez vos <span class="hero-expedition">expeditions</span></h1>
+          <p class="lead">Suivez vos colis en temps reel avec <span class="brand-inline"><span class="brand-cargo">Cargo</span><span class="brand-link">Link</span></span>.</p>
+        </div>
+        <div class="hero-actions hero-explore-wrap">
+          <a class="btn hero-explore-btn" href="#services">
+            <span class="label">Explore More</span>
+            <span class="arrow" aria-hidden="true">&raquo;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="welcome-intro" id="welcome-intro">
+      <div class="welcome-shape" aria-hidden="true"></div>
+      <p class="welcome-kicker">Welcome Transportation Company</p>
+      <h2>Providing Full Range of Transportation Worldwide</h2>
+      <p class="welcome-copy">At CargoLink, we specialize in getting your shipments where they need to go quickly, securely, and stress-free. Whether shipping across the country or across the globe, our reliable logistics and customer-first approach keep every delivery on time.</p>
+      <ul class="welcome-list">
+        <li>Reliable &amp; On-Time Delivery</li>
+        <li>Worldwide Reach</li>
+        <li>Customer-First Service</li>
+      </ul>
+      <a class="btn welcome-cta" href="#services">
+        <span class="label">Explore More</span>
+        <span class="arrow" aria-hidden="true">&raquo;</span>
+      </a>
+    </section>
+
+
+    <section id="quote-home" class="section quote-page home-quote">
+      <div class="quote-tabs" role="tablist" aria-label="Quote tabs">
+        <button class="quote-tab active" type="button" role="tab" aria-selected="true" data-quote-tab="quote">Request A Quote</button>
+        <a class="quote-tab quote-tab-link" role="tab" aria-selected="false" href="tracking.html">Track &amp; Trace</a>
+      </div>
+
+      <section class="quote-shell">
+        <div class="section-head">
+          <p class="eyebrow" id="quoteEyebrow">Quote</p>
+          <h2 id="quoteTitle">Request a Shipping Quote</h2>
+          <p id="quoteLead">Tell us about your shipment and we will send pricing quickly.</p>
+        </div>
+
+        <form id="quoteForm" class="quote-form" novalidate>
+          <fieldset>
+            <legend id="personalDataLegend">Personal Data</legend>
+            <div class="quote-grid two-cols">
+              <input id="quoteName" name="name" type="text" placeholder="Name" required>
+              <input id="quoteEmail" name="email" type="email" placeholder="Email" required>
+              <input id="quotePhone" name="phone" type="tel" placeholder="Phone" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend id="shipmentDataLegend">Shipment Data</legend>
+            <div class="quote-grid two-cols">
+              <input id="freightType" name="freightType" type="text" placeholder="Freight Type" required>
+              <input id="cityDeparture" name="cityDeparture" type="text" placeholder="City of Departure" required>
+              <input id="cityDelivery" name="cityDelivery" type="text" placeholder="Delivery City" required>
+              <input id="incotermsField" name="incoterms" type="text" placeholder="Incoterms (EXW, FOB, CIF...)" required>
+              <input id="weightField" name="weight" type="number" min="0" step="0.1" placeholder="Weight (kg)" required>
+              <input id="heightField" name="height" type="number" min="0" step="0.1" placeholder="Height (cm)" required>
+              <input id="widthField" name="width" type="number" min="0" step="0.1" placeholder="Width (cm)" required>
+              <input id="lengthField" name="length" type="number" min="0" step="0.1" placeholder="Length (cm)" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend id="servicesLegend">Additional Services</legend>
+            <div class="quote-options">
+              <label><input type="checkbox" name="express"> <span id="optExpress">Express Delivery</span></label>
+              <label><input type="checkbox" name="insurance"> <span id="optInsurance">Insurance</span></label>
+              <label><input type="checkbox" name="packaging"> <span id="optPackaging">Packaging</span></label>
+            </div>
+          </fieldset>
+
+          <button class="btn quote-submit" type="submit" id="quoteSubmit">Request For A Quote</button>
+          <p class="hint" id="quoteHint">Response time: usually within 24 hours.</p>
+        </form>
+
+        <div id="quoteSuccess" class="quote-success hidden" aria-live="polite"></div>
+      </section>
+    </section>
+    <section class="quick-actions">
+      <article>
+        <h3>Envoyer maintenant</h3>
+        <p>Trouver le bon service pour expedier rapidement.</p>
+      </article>
+      <article>
+        <h3>Obtenir un devis</h3>
+        <p>Estimer les couts et comparer les options de livraison.</p>
+      </article>
+      <article>
+        <h3>Compte professionnel</h3>
+        <p>Activez des tarifs entreprise et un support dedie.</p>
+      </article>
+    </section>
+
+    <section class="section stats-strip" aria-label="Indicateurs CargoLink">
+      <article class="stat-card">
+        <strong class="stat-value" data-target="120" data-suffix="+">0</strong>
+        <p>Pays desservis</p>
+      </article>
+      <article class="stat-card">
+        <strong class="stat-value" data-target="24" data-suffix="/7">0</strong>
+        <p>Support operationnel</p>
+      </article>
+      <article class="stat-card">
+        <strong class="stat-value" data-target="98" data-suffix="%">0</strong>
+        <p>Livraisons dans les delais</p>
+      </article>
+    </section>
+
+    <section class="section how-it-works" id="how-it-works">
+      <div class="section-head center">
+        <h2>Comment ca marche ?</h2>
+        <p>Suivez facilement vos expeditions en suivant ces etapes simples.</p>
+      </div>
+      <div class="steps">
+        <article class="step-card">
+          <div class="step-icon icon-orange">
+            <img src="img/Etape1.png" alt="Entrer le numero">
+          </div>
+          <div>
+            <h3><span>Etape 1:</span> Entrer le numero</h3>
+            <p>Saisissez votre numero de suivi dans la barre de recherche.</p>
+          </div>
+          <span class="step-badge">1</span>
+        </article>
+        <article class="step-card">
+          <div class="step-icon icon-blue">
+            <img src="img/Etape2.png" alt="Suivi en temps reel">
+          </div>
+          <div>
+            <h3><span>Etape 2:</span> Suivi en temps reel</h3>
+            <p>Consultez la progression de votre colis a chaque etape.</p>
+          </div>
+          <span class="step-badge">2</span>
+        </article>
+        <article class="step-card">
+          <div class="step-icon icon-green">
+            <img src="img/Etape3.png" alt="Livraison">
+          </div>
+          <div>
+            <h3><span>Etape 3:</span> Livraison</h3>
+            <p>Recevez une confirmation des que votre expedition est livree.</p>
+          </div>
+          <span class="step-badge">3</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section transport-showcase">
+      <div class="section-head">
+        <p class="eyebrow">Nos services</p>
+        <h2>Une chaine logistique complete</h2>
+      </div>
+      <div class="transport-carousel" id="transportCarousel">
+        <div class="transport-track" id="transportTrack">
+          <article class="transport-card" data-transport="air">
+            <div class="transport-copy">
+              <h3>Fret aerien</h3>
+              <p>Livraisons urgentes et prioritaires avec visibilite en temps reel.</p>
+              <a class="btn transport-cta" href="contact.html"><span class="label">Explore More</span><span class="arrow" aria-hidden="true">&raquo;</span></a>
+            </div>
+            <img src="img/service-air.png" alt="Fret aerien">
+          </article>
+          <article class="transport-card" data-transport="sea">
+            <div class="transport-copy">
+              <h3>Fret maritime</h3>
+              <p>Solutions competitives pour les volumes importants et internationaux.</p>
+              <a class="btn transport-cta" href="contact.html"><span class="label">Explore More</span><span class="arrow" aria-hidden="true">&raquo;</span></a>
+            </div>
+            <img src="img/service-sea.png" alt="Fret maritime">
+          </article>
+          <article class="transport-card" data-transport="road">
+            <div class="transport-copy">
+              <h3>Transport routier</h3>
+              <p>Distribution regionale et nationale avec planification optimisee.</p>
+              <a class="btn transport-cta" href="contact.html"><span class="label">Explore More</span><span class="arrow" aria-hidden="true">&raquo;</span></a>
+            </div>
+            <img src="img/service-road.png" alt="Transport routier">
+          </article>
+          <article class="transport-card" data-transport="customs">
+            <div class="transport-copy">
+              <h3>Douanes et conformite</h3>
+              <p>Accompagnement documentaire et conformite pour accelerer vos flux.</p>
+              <a class="btn transport-cta" href="contact.html"><span class="label">Explore More</span><span class="arrow" aria-hidden="true">&raquo;</span></a>
+            </div>
+            <img src="img/service-customs.png" alt="Douanes et conformite">
+          </article>
+        </div>
+      </div>
+      <div class="transport-dots" id="transportDots" aria-label="Transport slider controls"></div>
+    </section>
+
+    <section id="apropos" class="section section-alt about">
+      <div>
+        <p class="eyebrow">A propos</p>
+        <h2>Votre partenaire transport de confiance</h2>
+        <p>CargoLink accompagne entreprises et particuliers pour des expeditions fluides, securisees et tracables. Notre plateforme centralise les mises a jour de statut et la preuve de livraison.</p>
+        <ul class="ticks">
+          <li>Visibilite de bout en bout</li>
+          <li>Equipe operationnelle reactive</li>
+          <li>Suivi standardise multi-pays</li>
+        </ul>
+      </div>
+      <img src="img/about-warehouse.png" alt="Centre logistique CargoLink">
+    </section>
+
+    <section id="agents" class="section agents-showcase">
+      <div class="section-head">
+        <p class="eyebrow">Equipe</p>
+        <h2>Des experts transport a vos cotes</h2>
+      </div>
+      <div class="agents-grid">
+        <article class="agent-card">
+          <div class="agent-photo-wrap">
+            <span class="agent-stripe" aria-hidden="true"></span>
+            <img src="img/team-1.png" alt="Chef des operations CargoLink">
+          </div>
+          <div class="agent-badge">
+            <strong class="agent-years">12 Years</strong>
+            <span class="agent-role">Head of Operations</span>
+          </div>
+          <h3>Marc D.</h3>
+        </article>
+        <article class="agent-card">
+          <div class="agent-photo-wrap">
+            <span class="agent-stripe" aria-hidden="true"></span>
+            <img src="img/team-2.png" alt="Responsable service client CargoLink">
+          </div>
+          <div class="agent-badge">
+            <strong class="agent-years">9 Years</strong>
+            <span class="agent-role">Customer Success Manager</span>
+          </div>
+          <h3>Sonia K.</h3>
+        </article>
+        <article class="agent-card">
+          <div class="agent-photo-wrap">
+            <span class="agent-stripe" aria-hidden="true"></span>
+            <img src="img/team-3.png" alt="Coordinateur transport CargoLink">
+          </div>
+          <div class="agent-badge">
+            <strong class="agent-years">11 Years</strong>
+            <span class="agent-role">International Freight Coordinator</span>
+          </div>
+          <h3>Yassine A.</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="section-head">
+        <p class="eyebrow">Ils nous font confiance</p>
+        <h2>Temoignages clients</h2>
+      </div>
+      <div class="testimonials-grid">
+        <article>
+          <img src="img/testimonial-1.png" alt="Client satisfait">
+          <p>"Delais respectes et excellent suivi. Nous avons gagne du temps sur nos expeditions UE-Afrique."</p>
+          <strong>Responsable Supply Chain</strong>
+        </article>
+        <article>
+          <img src="img/testimonial-2.png" alt="Client satisfait">
+          <p>"Interface claire, support disponible et historique de tracking tres utile pour notre service client."</p>
+          <strong>Responsable E-commerce</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <img src="img/cta-background.png" alt="Fond logistique CargoLink">
+      <div class="cta-content">
+        <h2>Prets a optimiser vos expeditions ?</h2>
+        <p>Lancez votre premier suivi en quelques secondes.</p>
+        <a class="btn" href="tracking.html">Acceder au tracking</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <img class="footer-logo" src="img/logo-primary.png" alt="CargoLink">
+      <p>CargoLink - Plateforme logistique internationale.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Email: contact@cargolink-logistics.com</p>
+      <p>Tel: +1 (503) 753-7845</p>
+      <p>WhatsApp: +1 (503) 753-7845</p>
+      <p>Adresse: 24 Avenue de l'Europe, Paris</p>
+    </div>
+    <div>
+      <h4>Liens</h4>
+      <a href="tracking.html">Tracking</a>
+      <a href="contact.html">Contact</a>
+      <a href="mentions-legales.html">Mentions legales</a>
+      <a href="politique-confidentialite.html">Confidentialite</a>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/quote.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

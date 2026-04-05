@@ -1,0 +1,90 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote | CargoLink</title>
+  <meta name="description" content="Request a shipping quote with CargoLink.">
+  <link rel="icon" href="img/logo-icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="img/logo-primary.png" alt="CargoLink"></a>
+    <nav class="main-nav force-visible">
+      <a href="index.html">Home</a>
+      <a href="tracking.html">Tracking</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">FR</button>
+  </header>
+
+  <main class="section narrow quote-page">
+    <div class="quote-tabs" role="tablist" aria-label="Quote tabs">
+      <button class="quote-tab active" type="button" role="tab" aria-selected="true" data-quote-tab="quote">Request A Quote</button>
+      <a class="quote-tab quote-tab-link" role="tab" aria-selected="false" href="tracking.html">Track &amp; Trace</a>
+    </div>
+
+    <section class="quote-shell">
+      <div class="section-head">
+        <p class="eyebrow" id="quoteEyebrow">Quote</p>
+        <h1 id="quoteTitle">Request a Shipping Quote</h1>
+        <p id="quoteLead">Tell us about your shipment and we will send pricing quickly.</p>
+      </div>
+
+      <form id="quoteForm" class="quote-form" novalidate>
+        <fieldset>
+          <legend id="personalDataLegend">Personal Data</legend>
+          <div class="quote-grid two-cols">
+            <input id="quoteName" name="name" type="text" placeholder="Name" required>
+            <input id="quoteEmail" name="email" type="email" placeholder="Email" required>
+            <input id="quotePhone" name="phone" type="tel" placeholder="Phone" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend id="shipmentDataLegend">Shipment Data</legend>
+          <div class="quote-grid two-cols">
+            <input id="freightType" name="freightType" type="text" placeholder="Freight Type" required>
+            <input id="cityDeparture" name="cityDeparture" type="text" placeholder="City of Departure" required>
+            <input id="cityDelivery" name="cityDelivery" type="text" placeholder="Delivery City" required>
+            <input id="incotermsField" name="incoterms" type="text" placeholder="Incoterms (EXW, FOB, CIF...)" required>
+            <input id="weightField" name="weight" type="number" min="0" step="0.1" placeholder="Weight (kg)" required>
+            <input id="heightField" name="height" type="number" min="0" step="0.1" placeholder="Height (cm)" required>
+            <input id="widthField" name="width" type="number" min="0" step="0.1" placeholder="Width (cm)" required>
+            <input id="lengthField" name="length" type="number" min="0" step="0.1" placeholder="Length (cm)" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend id="servicesLegend">Additional Services</legend>
+          <div class="quote-options">
+            <label><input type="checkbox" name="express"> <span id="optExpress">Express Delivery</span></label>
+            <label><input type="checkbox" name="insurance"> <span id="optInsurance">Insurance</span></label>
+            <label><input type="checkbox" name="packaging"> <span id="optPackaging">Packaging</span></label>
+          </div>
+        </fieldset>
+
+        <button class="btn quote-submit" type="submit" id="quoteSubmit">Request For A Quote</button>
+        <p class="hint" id="quoteHint">Response time: usually within 24 hours.</p>
+      </form>
+
+      <div id="quoteSuccess" class="quote-success hidden" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer compact">
+    <p>© 2026 CargoLink. All rights reserved.</p>
+    <a href="mentions-legales.html">Legal notice</a>
+    <a href="politique-confidentialite.html">Privacy policy</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/quote.js"></script>
+</body>
+</html>
+

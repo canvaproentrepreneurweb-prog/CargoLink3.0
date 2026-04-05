@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tracking | CargoLink</title>
+  <meta name="description" content="Suivez votre expedition CargoLink en temps reel.">
+  <link rel="icon" href="img/logo-icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="tracking-screen">
+  <main class="tracking-v2-page">
+    <section class="tracking-v2-hero">
+      <div class="tracking-v2-overlay"></div>
+      <div class="tracking-v2-shell">
+        <div class="tracking-v2-topbar">
+          <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">FR</button>
+        </div>
+        <a class="tracking-brand-v2" href="index.html" aria-label="Retour a l'accueil">
+          <img src="img/logo-icon.png" alt="">
+          <span class="brand-wordmark">
+            <span class="brand-cargo">Cargo</span><span class="brand-link">Link</span>
+          </span>
+        </a>
+
+        <article class="tracking-v2-card">
+          <form id="trackingSearchForm" class="tracking-v2-search" autocomplete="off">
+            <div class="tracking-v2-search-row">
+              <div class="tracking-v2-input-wrap">
+                <span class="tracking-v2-input-icon">✔</span>
+                <input id="trackingSearchInput" type="text" placeholder="Ex: SKH009960661663S" required>
+              </div>
+              <button type="submit" class="tracking-v2-search-btn">Suivre</button>
+            </div>
+            <p class="hint">Exemples: SKH009960661663S, CLK20260327001</p>
+          </form>
+
+          <section id="trackingResult" class="tracking-v2-result hidden" aria-live="polite"></section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer compact">
+    <p>© 2026 CargoLink. Tous droits reserves.</p>
+    <a href="mentions-legales.html">Mentions legales</a>
+    <a href="politique-confidentialite.html">Confidentialite</a>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/tracking-data.js"></script>
+  <script src="js/tracking.js"></script>
+</body>
+</html>
